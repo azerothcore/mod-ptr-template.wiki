@@ -18,3 +18,4 @@
 |15|Main Hand|
 |16|Off Hand|
 |17|Ranged|
+|18|Tabard|
