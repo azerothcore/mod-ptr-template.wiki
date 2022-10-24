@@ -19,3 +19,13 @@
 |16|Off Hand|
 |17|Ranged|
 |18|Tabard|
+|200|Ammo|
+
+|SlotID|SlotName|
+|------|--------|
+|19|Container 1|
+|20|Container 2|
+|21|Container 3|
+|22|Container 4|
+
+Slots 23-38 are all backpack slots.
