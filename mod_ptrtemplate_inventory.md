@@ -29,3 +29,4 @@
 |22|Container 4|
 
 Slots 23-38 are all backpack slots.
+Currencies start at slot 118 in bag 0.
