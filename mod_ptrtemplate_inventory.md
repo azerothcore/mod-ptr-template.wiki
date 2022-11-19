@@ -19,15 +19,16 @@
 |16|Off Hand|
 |17|Ranged|
 |18|Tabard|
-|200|Ammo|
+|200|Ammo (Arbitrary)|
 
 |SlotID|SlotName|
 |------|--------|
-|19|Container 1|
-|20|Container 2|
-|21|Container 3|
-|22|Container 4|
+|19-22|Container Slots|
+|23-38|Backpack Slots|
+|39-66|Bank Slots|
+|67-73|Bank Container Slots|
+|74-85|Buyback Slots|
+|86-117|Keyring Slots|
+|118-149|Currency/Token Slots|
 
-Slots 23-38 are all backpack slots.
-
-Currencies start at slot 118 in bag 0.
+Anything past 38 is as of yet untested with this module.
