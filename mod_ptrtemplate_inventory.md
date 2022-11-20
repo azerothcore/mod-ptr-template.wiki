@@ -19,7 +19,7 @@
 |16|Off Hand|
 |17|Ranged|
 |18|Tabard|
-|200|Ammo (Arbitrary)|
+|>=150|Ammo (Arbitrary)|
 
 |SlotID|SlotName|
 |------|--------|
