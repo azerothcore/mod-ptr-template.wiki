@@ -1,3 +1,13 @@
+|Column|Enchant|
+|------|-------|
+|0|Permanent|
+|1|Temporary|
+|2|Socket|
+|3|Socket|
+|4|Socket|
+|5|Bonus|
+|6|Prismatic|
+
 |SlotID|SlotName|
 |------|--------|
 |0|Head|
