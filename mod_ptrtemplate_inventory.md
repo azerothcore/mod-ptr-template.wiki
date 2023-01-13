@@ -1,3 +1,4 @@
+The `Enchant[X]` column values are taken from `SpellItemEnchantment.dbc`.
 |Column|Enchant|
 |------|-------|
 |0|Permanent|
