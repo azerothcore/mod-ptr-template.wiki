@@ -43,3 +43,5 @@ The `Enchant[X]` column values are taken from `SpellItemEnchantment.dbc`.
 |118-149|Currency/Token Slots|
 
 Anything past 38 is as of yet untested with this module.
+
+Setting the bag ID of your item entry to a value higher than 4 will cause the item to go into the next available slot in the character's bags. If there are no available slots, the item will not be given to the player in any way. Items added in this way *cannot* be enchanted through the enchant columns as of the writing of this segment. If items need to be enchanted, they need to be explicitly placed.
