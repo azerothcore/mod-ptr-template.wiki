@@ -42,6 +42,6 @@ The `Enchant[X]` column values are taken from `SpellItemEnchantment.dbc`.
 |86-117|Keyring Slots|
 |118-149|Currency/Token Slots|
 
-Bank container slots still need to be purchased. If they are not purchased before the character logs out after applying the template, the items in those slots will be mailed to the character, as the server considers them invalidly placed. Buyback slots do not seem able to have items added.
+Buyback slots do not seem able to have items added.
 
 Setting the bag ID of your item entry to a value higher than 4 will cause the item to go into the next available slot in the character's bags. If there are no available slots, the item will not be given to the player in any way. Items added in this way *cannot* be enchanted through the enchant columns as of the writing of this segment. If items need to be enchanted, they need to be explicitly placed.
