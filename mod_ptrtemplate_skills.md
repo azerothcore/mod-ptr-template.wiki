@@ -7,3 +7,5 @@
 |Value|Skill level|
 |Max|Max value of the skill|
 |Comment|Comment|
+
+[List of typical skills and their respective IDs](https://gist.github.com/heyitsbench/335c9629ebbcdb70e0f8736c52300eb4).
