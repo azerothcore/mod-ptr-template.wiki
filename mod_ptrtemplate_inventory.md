@@ -45,3 +45,5 @@ The `Enchant[X]` column values are taken from `SpellItemEnchantment.dbc`.
 Buyback slots do not seem able to have items added.
 
 Setting the bag ID of your item entry to a value higher than 4 will cause the item to go into the next available slot in the character's bags. If there are no available slots, the item will not be given to the player in any way. Items added in this way *cannot* be enchanted through the enchant columns as of the writing of this segment. If items need to be enchanted, they need to be explicitly placed.
+
+Labelled images: [Paper doll](https://user-images.githubusercontent.com/38561765/220542287-1e3239e9-dbc9-4063-93bf-9b9d384b8ecb.png), [bags](https://user-images.githubusercontent.com/38561765/220542236-a73963c4-ad68-4fa7-b051-4eed9c17cd81.png).
