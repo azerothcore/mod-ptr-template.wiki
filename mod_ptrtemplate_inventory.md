@@ -14,20 +14,20 @@ The `Enchant[X]` column values are taken from `SpellItemEnchantment.dbc`.
 |0|Head|
 |1|Neck|
 |2|Shoulder|
-|3|Shirt|
+|3|Body|
 |4|Chest|
 |5|Waist|
 |6|Legs|
 |7|Feet|
 |8|Wrist|
-|9|Hands|
-|10|Finger|
-|11|Finger|
-|12|Trinket|
-|13|Trinket|
+|9|Hand|
+|10|Finger1|
+|11|Finger2|
+|12|Trinket1|
+|13|Trinket2|
 |14|Back|
-|15|Main Hand|
-|16|Off Hand|
+|15|Main hand|
+|16|Off hand|
 |17|Ranged|
 |18|Tabard|
 |>=150|Ammo (Arbitrary)|
